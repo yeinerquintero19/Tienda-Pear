@@ -1,0 +1,260 @@
+[
+  {
+    "id": "pearbook-pro",
+    "name": "PearBook Pro",
+    "tagline": "Un poder monstruoso. Y delicioso.",
+    "category": "Computadoras",
+    "categorySlug": "mac",
+    "price": 2499,
+    "emoji": "💻",
+    "colors": ["#3b3b3b", "#b7b7b7", "#f2f2f2"],
+    "description": "El PearBook Pro con chip Pera M3 Pro lleva el rendimiento de una pera madura al siguiente nivel. Perfecto para crear, editar y compilar sin que se te haga agua la boca.",
+    "specs": ["Chip Pera M3 Pro", "Pantalla Liquid Retina XDR 14\"", "Hasta 22 horas de reproducción de video", "36 GB de memoria unificada"]
+  },
+  {
+    "id": "pearbook-air",
+    "name": "PearBook Air",
+    "tagline": "Ligero. Rápido. Imposible de ignorar.",
+    "category": "Computadoras",
+    "categorySlug": "mac",
+    "price": 1299,
+    "emoji": "💻",
+    "colors": ["#e8e4d8", "#c8c8c8", "#2f2f2f"],
+    "description": "Fino como una hoja y suave como una pera. El PearBook Air con chip Pera M3 es ideal para todo, desde revisar tu correo hasta editar video 4K.",
+    "specs": ["Chip Pera M3", "Pantalla Liquid Retina 13.6\"", "Hasta 18 horas de reproducción de video", "18 GB de memoria unificada"]
+  },
+  {
+    "id": "pearphone-15",
+    "name": "PearPhone 15",
+    "tagline": "Tres generaciones. Un solo sabor. La pera que empezó todo.",
+    "category": "Teléfonos",
+    "categorySlug": "phone",
+    "emoji": "📱",
+    "isPhone": true,
+    "description": "La pera que empezó todo. Con Isla Dinámica, cámara de 48MP y modelos para todos los gustos: Normal, Pro y Pro Max. Mírala por detrás y verás por qué da miedo.",
+    "specs": ["Chip Pera A16", "Isla Dinámica", "Cámara de 48MP", "USB-C", "Hasta 20 horas de reproducción de video"],
+    "storage": [
+      { "label": "256GB", "extra": 0 },
+      { "label": "512GB", "extra": 150 },
+      { "label": "1TB", "extra": 350 },
+      { "label": "2TB", "extra": 600 }
+    ],
+    "models": {
+      "normal": {
+        "label": "Normal",
+        "basePrice": 799,
+        "tagline": "El sabor de siempre. Ahora mejor.",
+        "cameraName": "Cámara dual de 48MP",
+        "cameras": 2,
+        "periscope": false,
+        "colors": ["#3a3a3c", "#2f6df6", "#5ed24f", "#f5d13b", "#f2a0bd"]
+      },
+      "pro": {
+        "label": "Pro",
+        "basePrice": 999,
+        "tagline": "Titanio. Pro. Pura pera.",
+        "cameraName": "Sistema de cámara Pro de 48MP",
+        "cameras": 3,
+        "periscope": false,
+        "colors": ["#8d857d", "#7c8799", "#e9e9e0", "#4a4a4a"]
+      },
+      "promax": {
+        "label": "Pro Max",
+        "basePrice": 1199,
+        "tagline": "El máximo poder de la pera.",
+        "cameraName": "Cámara Pro Max con periscopio",
+        "cameras": 3,
+        "periscope": true,
+        "colors": ["#8d857d", "#7c8799", "#e9e9e0", "#4a4a4a"]
+      }
+    }
+  },
+  {
+    "id": "pearphone-16",
+    "name": "PearPhone 16",
+    "tagline": "Más rápido. Más dulce. La evolución de la pera.",
+    "category": "Teléfonos",
+    "categorySlug": "phone",
+    "emoji": "📱",
+    "isPhone": true,
+    "description": "La evolución de la pera. Chip Pera A18, botón de captura con sabor a pera y más potencia de la que puedes morder. Elige tu modelo y tus TB.",
+    "specs": ["Chip Pera A18", "Isla Dinámica", "Cámara Fusion de 48MP", "Botón de captura de pera", "Hasta 22 horas de reproducción de video"],
+    "storage": [
+      { "label": "256GB", "extra": 0 },
+      { "label": "512GB", "extra": 150 },
+      { "label": "1TB", "extra": 350 },
+      { "label": "2TB", "extra": 600 }
+    ],
+    "models": {
+      "normal": {
+        "label": "Normal",
+        "basePrice": 849,
+        "tagline": "El sabor de siempre. Ahora mejor.",
+        "cameraName": "Cámara dual de 48MP",
+        "cameras": 2,
+        "periscope": false,
+        "colors": ["#3a3a3c", "#2f6df6", "#5ed24f", "#f5d13b", "#f2a0bd", "#d9a6f7"]
+      },
+      "pro": {
+        "label": "Pro",
+        "basePrice": 1099,
+        "tagline": "Titanio. Pro. Pura pera.",
+        "cameraName": "Sistema de cámara Pro de 48MP",
+        "cameras": 3,
+        "periscope": false,
+        "colors": ["#8d857d", "#7c8799", "#e9e9e0", "#4a4a4a"]
+      },
+      "promax": {
+        "label": "Pro Max",
+        "basePrice": 1299,
+        "tagline": "El máximo poder de la pera.",
+        "cameraName": "Cámara Pro Max con periscopio",
+        "cameras": 3,
+        "periscope": true,
+        "colors": ["#8d857d", "#7c8799", "#e9e9e0", "#4a4a4a"]
+      }
+    }
+  },
+  {
+    "id": "pearphone-17",
+    "name": "PearPhone 17",
+    "tagline": "La pera más poderosa. Nunca tan pro.",
+    "category": "Teléfonos",
+    "categorySlug": "phone",
+    "emoji": "📱",
+    "isPhone": true,
+    "description": "La pera más poderosa jamás creada. Nuevo chip Pera A19 Pro, batería de 2 días y un sistema de cámara que no deja de sorprender. Normal, Pro o Pro Max, con hasta 2TB.",
+    "specs": ["Chip Pera A19 Pro", "Isla Dinámica", "Cámara Fusion de 48MP", "Hasta 26 horas de reproducción de video"],
+    "storage": [
+      { "label": "256GB", "extra": 0 },
+      { "label": "512GB", "extra": 150 },
+      { "label": "1TB", "extra": 350 },
+      { "label": "2TB", "extra": 600 }
+    ],
+    "models": {
+      "normal": {
+        "label": "Normal",
+        "basePrice": 899,
+        "tagline": "El sabor de siempre. Ahora mejor.",
+        "cameraName": "Cámara dual de 48MP",
+        "cameras": 2,
+        "periscope": false,
+        "colors": ["#3a3a3c", "#2f6df6", "#5ed24f", "#f5d13b", "#f2a0bd"]
+      },
+      "pro": {
+        "label": "Pro",
+        "basePrice": 1199,
+        "tagline": "Titanio. Pro. Pura pera.",
+        "cameraName": "Sistema de cámara Pro de 48MP",
+        "cameras": 3,
+        "periscope": false,
+        "colors": ["#8d857d", "#7c8799", "#e9e9e0", "#4a4a4a"]
+      },
+      "promax": {
+        "label": "Pro Max",
+        "basePrice": 1399,
+        "tagline": "El máximo poder de la pera.",
+        "cameraName": "Cámara Pro Max con periscopio",
+        "cameras": 3,
+        "periscope": true,
+        "colors": ["#8d857d", "#7c8799", "#e9e9e0", "#4a4a4a"]
+      }
+    }
+  },
+  {
+    "id": "pearpods-pro",
+    "name": "PearPods Pro",
+    "tagline": "Cancela el ruido. Deja entrar el jugo.",
+    "category": "Audio",
+    "categorySlug": "audio",
+    "price": 249,
+    "emoji": "🎧",
+    "colors": ["#f2f2f2"],
+    "description": "Cancelación activa de ruido y audio espacial personalizado. Tan cómodos que se te olvida que estás escuchando con frutas.",
+    "specs": ["Cancelación activa de ruido", "Audio espacial personalizado", "Hasta 6 horas de reproducción de audio", "Estuche MagSafe"]
+  },
+  {
+    "id": "pearpods",
+    "name": "PearPods",
+    "tagline": "Sonido dulce para tus oídos.",
+    "category": "Audio",
+    "categorySlug": "audio",
+    "price": 129,
+    "emoji": "🎧",
+    "colors": ["#f2f2f2"],
+    "description": "Los clásicos PearPods con chip Pera H2. Audio espacial, Bluetooth 5.3 y una cáscara que se desliza con elegancia.",
+    "specs": ["Chip Pera H2", "Audio espacial", "Bluetooth 5.3", "30 horas de batería total"]
+  },
+  {
+    "id": "pearwatch-ultra",
+    "name": "PearWatch Ultra",
+    "tagline": "Aventura. Aunque madures.",
+    "category": "Relojes",
+    "categorySlug": "watch",
+    "price": 799,
+    "emoji": "⌚",
+    "colors": ["#f2f2f2", "#f2c9a8"],
+    "description": "Diseñado para la aventura extrema. Carcasa de titanio, GPS de doble frecuencia y resistencia al agua, a la presión y a las ganas de comerla.",
+    "specs": ["Carcasa de titanio 49mm", "GPS de doble frecuencia", "Resistencia al agua 100m", "Batería de hasta 72 horas"]
+  },
+  {
+    "id": "pearwatch",
+    "name": "PearWatch Series 9",
+    "tagline": "Tu salud, tan dulce como tú.",
+    "category": "Relojes",
+    "categorySlug": "watch",
+    "price": 399,
+    "emoji": "⌚",
+    "colors": ["#f2f2f2", "#3b3b3b", "#c9daf2"],
+    "description": "El reloj más popular del mundo. ECG, oxígeno en sangre y seguimiento del sueño para que descanses como una pera en su árbol.",
+    "specs": ["Chip S9 SiP", "ECG y oxígeno en sangre", "Seguimiento del sueño", "Brightness hasta 2000 nits"]
+  },
+  {
+    "id": "pearpad-pro",
+    "name": "PearPad Pro",
+    "tagline": "Tu próxima computadora no es una computadora.",
+    "category": "Tablets",
+    "categorySlug": "tablet",
+    "price": 1099,
+    "emoji": "📲",
+    "colors": ["#f2f2f2", "#3b3b3b"],
+    "description": "El PearPad Pro con chip Pera M4 y pantalla Ultra Retina XDR. Tan fino como una cáscara y tan rápido como una pera lanzada.",
+    "specs": ["Chip Pera M4", "Pantalla Ultra Retina XDR 11\"", "Soporta PearPencil Pro", "Thunderbolt y eSIM", "Hasta 10 horas de reproducción de video"]
+  },
+  {
+    "id": "pearpad-air",
+    "name": "PearPad Air",
+    "tagline": "Delgado. Ligero. Delicioso.",
+    "category": "Tablets",
+    "categorySlug": "tablet",
+    "price": 599,
+    "emoji": "📲",
+    "colors": ["#c9daf2", "#f2c9c9", "#d8f2c9", "#f2f2f2"],
+    "description": "Con el chip Pera M2 y soporte para el nuevo PearPencil Pro. La tablet perfecta para dibujar, ver series y tomar notas.",
+    "specs": ["Chip Pera M2", "Pantalla Liquid Retina 11\"", "Soporta PearPencil Pro", "Wi-Fi 6E", "Hasta 10 horas de reproducción de video"]
+  },
+  {
+    "id": "peartv",
+    "name": "PearTV 4K",
+    "tagline": "El centro del entretenimiento.",
+    "category": "Televisión",
+    "categorySlug": "tv",
+    "price": 179,
+    "emoji": "📺",
+    "colors": ["#3b3b3b"],
+    "description": "Dolby Vision, Dolby Atmos y el chip Pera A15. Tu sala se convierte en el mejor frutero del cine.",
+    "specs": ["Chip Pera A15", "Dolby Vision y Atmos", "Control remoto Siri", "4K HDR con alta tasa de refresco"]
+  },
+  {
+    "id": "pear-vision",
+    "name": "PearVision",
+    "tagline": "Bienvenido al espacial. Con sabor a pera.",
+    "category": "Espacial",
+    "categorySlug": "spatial",
+    "price": 3499,
+    "emoji": "🥽",
+    "colors": ["#3b3b3b"],
+    "description": "Una computadora espacial revolucionaria que mezcla contenido digital con el mundo real. Solo pera puede hacer esto.",
+    "specs": ["visionOS", "Pantalla micro-OLED de 23MP", "Seguimiento de ojos y manos", "Audio espacial avanzado"]
+  }
+]
